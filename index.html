@@ -13,8 +13,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@300&display=swap" rel="stylesheet">
-  <meta name="description" content="A dashboard of Clocks displaying World Time Zones for cities around the world, including London, Delhi, Seoul, Singapore and Hangzhou. Created by Not Bad Industrial">
-  <meta name="keywords" content="clocks, time, worldwide, world, clock, timezone, timezones, not bad industrial, GMT, Willemstad, Curacao, rio de janeiro, edinburgh, rome, riyadh, istanbul, delhi, hangzhou, singapore, seoul, world, international, dashboard, ">
+  <meta name="description" content="A dashboard of Clocks displaying World Time Zones for cities around the world, including London, Delhi, Seoul, Singapore and Shanghai. Created by Not Bad Industrial">
+  <meta name="keywords" content="clocks, time, worldwide, world, clock, timezone, timezones, not bad industrial, GMT, Willemstad, Curacao, brasilia, edinburgh, rome, riyadh, istanbul, delhi, shanghai, singapore, seoul, world, international, dashboard, ">
   <script src="clocks.js"></script>
   <title>
     Clock - Not Bad Industrial
@@ -22,13 +22,18 @@
   <meta name"viewport" content="width=device-width, intial-scale=1">
 </head>
 <body onload="updateClocks()" class='edinburgh'>
+  <input type="checkbox" id="theme-toggle" class="theme-toggle" role="switch" aria-label="Light mode">
+  <label for="theme-toggle" class="theme-toggle-label" title="Toggle light mode">
+    <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+  </label>
   <div class='navcentre'>
     <a href='willemstad.html' class='link'>Willemstad</a>
-    <a href='rio.html' class='link'>Rio</a>
+    <a href='brasilia.html' class='link'>Brasilia</a>
     <a href='index.html' class='link'>Edinburgh</a>
-    <a href='hangzhou.html' class='link'>Hangzhou</a>
+    <a href='frankfurt.html' class='link'>Frankfurt</a>
+    <a href='shanghai.html' class='link'>Shanghai</a>
     <a href='seoul.html' class='link'>Seoul</a>
-    <a href='tokyo.html' class='link'>Tokyo</a>
   </div>
   <div class="container">
     <div class="center">
@@ -40,6 +45,6 @@
 
 </body>
 
-<footer><img src="NBNDWider.png" alt="Not Bad Industrial Logo" class="logo"></footer>
+<footer>Pengii Initiatives</footer>
 
 </html>

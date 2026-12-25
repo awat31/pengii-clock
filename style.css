@@ -20,22 +20,100 @@ body{
 
 }
 
-/.edinburgh{
-  /*background-image: linear-gradient(to bottom right,#920596,#ffbb6a);*/
-  background-image: linear-gradient(to bottom right,#424242,#262626);
-
+.edinburgh{
+  background-color: #000114;
 }
 
-.hangzhou{
-  background-image: linear-gradient(to bottom right,#9e0007,#FF7177);
+.brasilia{
+  background-image: linear-gradient(to bottom right,#082b1c,#0b1c17);
+}
+
+.shanghai{
+  background-image: linear-gradient(to bottom right,#310d10,#1b090c);
 }
 
 .seoul{
-  background-image: linear-gradient(to bottom right,#0f0071,#ffffff);
+  background-image: linear-gradient(to bottom right,#d4d8dc,#b8bdc2);
+}
+
+.seoul{
+  color: #303030;
 }
 
 .willemstad{
-  background-image: linear-gradient(to bottom right,#0f0071,#efff06);
+  background-image: linear-gradient(to bottom right,#152c39,#0a1c2a);
+}
+
+.frankfurt{
+  background-image: linear-gradient(to bottom right,#252525,#121212);
+}
+
+body:has(.theme-toggle:checked){
+  color: #303030;
+}
+
+.edinburgh:has(.theme-toggle:checked){
+  background-color: #e1e2f0;
+}
+
+.brasilia:has(.theme-toggle:checked){
+  background-image: linear-gradient(to bottom right,#d4eadd,#b7d5c3);
+}
+
+.willemstad:has(.theme-toggle:checked){
+  background-image: linear-gradient(to bottom right,#d3e6ee,#b5d3e0);
+}
+
+.frankfurt:has(.theme-toggle:checked){
+  background-image: linear-gradient(to bottom right,#e2e2e2,#c7c7c7);
+}
+
+.shanghai:has(.theme-toggle:checked){
+  background-image: linear-gradient(to bottom right,#f0d7d8,#dfbabc);
+}
+
+.seoul:has(.theme-toggle:not(:checked)){
+  background-image: linear-gradient(to bottom right,#252a2e,#121619);
+  color: rgb(110,110,110);
+}
+
+.theme-toggle{
+  position: fixed;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.theme-toggle-label{
+  position: fixed;
+  top: 10px;
+  right: 16px;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+
+.theme-toggle-label svg{
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.theme-toggle:focus-visible + .theme-toggle-label{
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.theme-toggle:not(:checked) + .theme-toggle-label .sun,
+.theme-toggle:checked + .theme-toggle-label .moon{
+  display: none;
 }
 
 a{
@@ -44,7 +122,7 @@ a{
 
 .link{
   text-decoration: none;
-  color: rgb(110,110,110);
+  color: inherit;
   /*color: #B3C7CC;*/
   padding-left: 40px;
   font-size: 18px;
@@ -52,6 +130,8 @@ a{
 
 .navcentre{
   text-align: center;
+  padding-left: 56px;
+  padding-right: 56px;
   padding-bottom: 0px;
   margin-bottom: 0px;
 
@@ -122,13 +202,13 @@ p{
 
 footer{
   position: fixed;
-  color: rgb(30,30,30);
+  color: inherit;
   left: 0;
   bottom:0;
   width: 100%;
   text-align: center;
-  font-size: 14px;
-  font-family: Helvetica;
+  font-size: 16px;
+  font-family: 'Source Code Pro', monospace;
 }
 
 @media only screen and (max-width: 1080px) {
