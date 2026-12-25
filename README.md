@@ -1,8 +1,5 @@
-# clock
-A clock web display to use at work
+# Clock
 
+A static world clock display by Pengii Initiatives. Open `index.html` in a browser or host the files on any static web server; no build or database is required.
 
-## Try Later 
-https://codepen.io/eehayman/pen/jVPKpN <br>
-https://codepen.io/tstoik/pen/gaawRR <br>
-https://codepen.io/paulnoble/pen/NqxdLm/ <br>
+The clocks use browser JavaScript and time-zone data to update every second. The light/dark switch uses CSS only and does not save its selection across pages. Fonts are loaded from Google Fonts, with local fallbacks when unavailable.

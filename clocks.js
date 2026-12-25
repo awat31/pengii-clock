@@ -13,6 +13,5 @@ function updateClocks() {
   }
 }
 
-// Update every minute:
-setInterval(updateClocks, 1000);
 updateClocks();
+setInterval(updateClocks, 1000);
