@@ -1,45 +1,45 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" href="favicon.png">
   <link rel="stylesheet" href="style.css" type="text/css"/>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Roboto+Condensed:300" rel="stylesheet";>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@300&display=swap" rel="stylesheet">
-  <meta name="description" content="A dashboard of Clocks displaying World Time Zones for cities around the world, including London, Delhi, Seoul, Singapore and Hangzhou. Created by Not Bad Industrial">
-  <meta name="keywords" content="clocks, time, worldwide, world, clock, timezone, timezones, not bad industrial, GMT, Willemstad, Curacao, rio de janeiro, edinburgh, rome, riyadh, istanbul, delhi, hangzhou, singapore, seoul, world, international, dashboard, ">
-  <script src="clocks.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300&amp;family=Source+Code+Pro:wght@300&amp;display=swap" rel="stylesheet">
+  <meta name="description" content="A dashboard of Clocks displaying World Time Zones for cities around the world, including London, Delhi, Seoul, Singapore and Shanghai. Created by Pengii Initiatives">
+  <meta name="keywords" content="clocks, time, worldwide, world, clock, timezone, timezones, Pengii Initiatives, GMT, Willemstad, Curacao, brasilia, edinburgh, rome, riyadh, istanbul, delhi, shanghai, singapore, seoul, world, international, dashboard, ">
+  <script src="clocks.js" defer></script>
   <title>
-    Clock - Not Bad Industrial
+    Clock - Pengii Initiatives
   </title>
-  <meta name"viewport" content="width=device-width, intial-scale=1">
 </head>
-<body onload="updateClocks()">
+<body class='willemstad'>
+  <input type="checkbox" id="theme-toggle" class="theme-toggle" role="switch" aria-label="Light mode">
+  <label for="theme-toggle" class="theme-toggle-label" title="Toggle light mode">
+    <span class="moon" aria-hidden="true"></span>
+    <span class="sun" aria-hidden="true"></span>
+  </label>
   <div class='navcentre'>
     <a href='willemstad.html' class='link'>Willemstad</a>
-    <a href='rio.html' class='link'>Rio</a>
+    <a href='brasilia.html' class='link'>Brasilia</a>
     <a href='index.html' class='link'>Edinburgh</a>
-    <a href='hangzhou.html' class='link'>Hangzhou</a>
+    <a href='frankfurt.html' class='link'>Frankfurt</a>
+    <a href='shanghai.html' class='link'>Shanghai</a>
     <a href='seoul.html' class='link'>Seoul</a>
-    <a href='tokyo.html' class='link'>Tokyo</a>
   </div>
   <div class="container">
     <div class="center">
       <span class="clock" data-timezone="America/Curacao"></span>
+      <noscript><p>JavaScript is required to display the time.</p></noscript>
       <p class='local'>WILLEMSTAD</p>
     </div>
   </div>
 
 
-</body>
+<footer>Pengii Initiatives</footer>
 
-<footer><img src="NBNDWider.png" alt="Not Bad Industrial Logo" class="logo"></footer>
+</body>
 
 </html>
